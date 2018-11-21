@@ -10,3 +10,5 @@ Some resources:
 
    * <https://github.com/ucsb-cs56-pconrad/sparkjava-rest-mlab-frontend>
 
+Potential solution to updating thymeleaf room entries based on building entry:
+https://stackoverflow.com/questions/27167675/update-form-spring-mvc-thymeleaf
