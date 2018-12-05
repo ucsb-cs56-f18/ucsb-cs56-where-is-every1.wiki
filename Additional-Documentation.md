@@ -25,11 +25,12 @@ One of our biggest roadblocks for a while was figuring out how to store the copi
 
 An attempt was made to integrate MLab with SparkJava, however, it was difficult to input all the data manually. Thus, we decided to stick with parsing the data into the json files, and accessing our information there. Although our data is stored locally in a file, we hope to someday move to MongoDB and pull data for classes in the future. 
 
-We utilized different resources 
-How to use spring-boot, MongoDB, and heroku. 
-https://www.youtube.com/watch?v=KcbLQRJafKY
-Retrieving documents in the code http://www.thejavageek.com/2015/08/24/retrieve-documents-from-mongodb-using-java/ 
-Commands to use in the terminal to connect to the MLab database and input data manually through the command line  https://docs.mlab.com/ 
+We utilized different resources such as: 
+* How to use spring-boot, MongoDB, and heroku. 
+* https://www.youtube.com/watch?v=KcbLQRJafKY
+* Retrieving documents in the code http://www.thejavageek.com/2015/08/24/retrieve-documents-from-mongodb-using-java/ 
+* Commands to use in the terminal to connect to the MLab database and input data manually through the command line  https://docs.mlab.com/ 
+* Understanding how to use MLab https://github.com/chan4est/ucsb-cs56-mongodb-mlab-tut
 
 **Future Plans:**
 
